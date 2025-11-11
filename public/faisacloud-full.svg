@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">FAISACLOUD — Fast. Easy. Everywhere.</title>
+  <desc id="desc">Vector logo: green gradient cloud mark with wordmark and tagline.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BDF4C8"/>
+      <stop offset="100%" stop-color="#35D335"/>
+    </linearGradient>
+    <style>
+      .wordmark { font: 700 72px/1.1 'Poppins', 'Montserrat', 'Segoe UI', Arial, sans-serif; letter-spacing: 6px; fill: #30d03a; }
+      .tagline  { font: 500 28px/1.2 'Poppins', 'Montserrat', 'Segoe UI', Arial, sans-serif; fill: #2fbf63; }
+      .a-tri { font-weight:700 }
+    </style>
+  </defs>
+
+  <!-- Icon -->
+  <g transform="translate(40,70)" fill="none" stroke="url(#g)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 206
+             C88 173 115 146 148 146
+             C153 146 158 147 163 148
+             C177 112 212 86 253 86
+             C298 86 336 114 351 154
+             M216 206 L332 122
+             C346 112 365 112 378 123
+             C392 135 394 157 382 171
+             C371 185 354 193 336 193
+             H299" />
+    <path d="M216 206 H148
+             C121 206 100 185 100 158
+             C100 131 121 110 148 110
+             C168 110 186 121 196 138" />
+  </g>
+
+  <!-- Wordmark -->
+  <text x="420" y="200" class="wordmark">FAI</text>
+  <!-- Triangle A (stylized) -->
+  <polygon points="604,140 636,204 572,204" fill="#30d03a"/>
+  <text x="642" y="200" class="wordmark">CLOUD</text>
+
+  <!-- Tagline -->
+  <text x="420" y="260" class="tagline">Fast. Easy. Everywhere.</text>
+</svg>

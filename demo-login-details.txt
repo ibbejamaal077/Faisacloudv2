@@ -1,0 +1,4 @@
+Demo Accounts:
+Admin: admin@pos.com / admin123
+Manager: manager@pos.com / manager123
+Cashier: cashier@pos.com / cashier123

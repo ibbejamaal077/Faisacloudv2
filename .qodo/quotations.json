@@ -1,0 +1,25 @@
+[
+  {
+    "id": "QUO-000001",
+    "customerId": "1",
+    "customerName": "John Doe",
+    "items": [
+      {
+        "productId": "4",
+        "name": "iPad Pro 12.9",
+        "sku": "IPD-PRO-129-GRY",
+        "price": 1199,
+        "quantity": 1,
+        "discount": 0,
+        "total": 1199
+      }
+    ],
+    "subtotal": 1199,
+    "discountAmount": 0,
+    "taxAmount": 95.92,
+    "total": 1294.92,
+    "status": "draft",
+    "createdAt": "2025-08-25T23:23:04.107Z",
+    "validUntil": "2025-09-01T00:00:00.000Z"
+  }
+]

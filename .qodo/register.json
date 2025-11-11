@@ -1,0 +1,44 @@
+{
+  "current": {
+    "id": "1756160905602",
+    "openedAt": "2025-08-25T22:28:25.602Z",
+    "openingBalance": 0,
+    "transactionsTotal": 0,
+    "openedBy": {
+      "name": "User"
+    }
+  },
+  "history": [
+    {
+      "id": "1756160714371",
+      "openedAt": "2025-08-25T22:25:14.371Z",
+      "openingBalance": 0,
+      "transactionsTotal": 0,
+      "openedBy": {
+        "name": "User"
+      },
+      "closedAt": "2025-08-25T22:28:07.103Z",
+      "closingBalance": 0
+    },
+    {
+      "id": "1756160893074",
+      "openedAt": "2025-08-25T22:28:13.074Z",
+      "openingBalance": 0,
+      "transactionsTotal": 0,
+      "openedBy": {
+        "name": "User"
+      },
+      "closedAt": "2025-08-25T22:28:21.165Z",
+      "closingBalance": 0
+    },
+    {
+      "id": "1756160905602",
+      "openedAt": "2025-08-25T22:28:25.602Z",
+      "openingBalance": 0,
+      "transactionsTotal": 0,
+      "openedBy": {
+        "name": "User"
+      }
+    }
+  ]
+}

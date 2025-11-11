@@ -1,0 +1,84 @@
+:root {
+  --brand:#4a7d6a;
+  --card:#ffffff;
+  --ink:#333333;
+  --muted:#f4f6f5;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin:0;
+  padding:0;
+  background:#f9f9f9;
+  color:var(--ink);
+  font-size:12pt; /* Base font size */
+}
+
+/* A4 page size styling with safe margins */
+.document {
+  background:var(--card);
+  border:1px solid #ddd;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,.05);
+  padding:20mm; /* 20mm margin inside the page */
+  width:210mm;
+  min-height:297mm;
+  margin:auto;
+  box-sizing:border-box;
+}
+
+/* Header with company info and title */
+.header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:40px; }
+.company-info { text-align:left; line-height:2; }
+.company-info p { margin:0; line-height:2; font-size:11pt; }
+.company-info p strong { font-size:16pt; }
+
+h2 { margin:0; color:var(--brand); font-size:30px; font-weight:700; font-family: Arial, sans-serif; }
+
+.info-section { display:flex; justify-content:space-between; align-items:flex-start; }
+.bill-to, .quote-details { width:45%; }
+.bill-to strong, .quote-details strong { color:var(--brand); font-size:14px; }
+.bill-to p, .quote-details p { line-height:2; margin:0; font-size:11pt; }
+.quote-details { text-align:right; }
+
+/* Table */
+table { width:100%; border-collapse:separate; border-spacing:0; margin-top:32px; table-layout:fixed; border-radius:8px; overflow:hidden; font-size:14px; }
+colgroup col:nth-child(1){ width:12%; }
+colgroup col:nth-child(2){ width:54%; }
+colgroup col:nth-child(3){ width:17%; }
+colgroup col:nth-child(4){ width:17%; }
+
+thead th { background:var(--brand); color:#fff; padding:12px; font-weight:700; font-size:14px; }
+thead th:nth-child(1), thead th:nth-child(2){ text-align:left; }
+thead th:nth-child(3), thead th:nth-child(4){ text-align:right; }
+
+tbody td { padding:12px; border-bottom:1px solid #ddd; font-size:14px; }
+tbody td:nth-child(1), tbody td:nth-child(2){ text-align:left; }
+tbody td:nth-child(3), tbody td:nth-child(4){ text-align:right; }
+
+/* Divider before totals */
+tbody tr:last-child td { border-bottom:2px solid var(--brand); }
+
+/* Tfoot totals perfectly aligned to Amount column */
+tfoot td { padding:8px 12px; font-size:14px; }
+tfoot td:first-child { text-align:right; color:#444; }
+tfoot td:last-child { text-align:right; }
+tfoot tr.total td { font-weight:700; background:#eaf2ee; border-top:1px solid #c9ddd4; }
+
+/* Print support */
+@media print {
+  body { background:#fff; }
+  .document { box-shadow:none; border:none; border-radius:0; width:210mm; min-height:297mm; padding:15mm; }
+}
+
+.terms { font-size:12px; }
+
+.signature {
+  margin-top:120px; /* increased space above */
+  border-top:2px solid var(--brand);
+  width:250px;
+  text-align:center;
+  padding-top:10px;
+  margin-left:auto;
+  margin-right:auto;
+  color:var(--brand);
+}

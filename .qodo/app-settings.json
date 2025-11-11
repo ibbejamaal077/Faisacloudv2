@@ -1,0 +1,75 @@
+{
+  "store": {
+    "name": "FaisaCloud",
+    "address": "H13-05-03, Phase 2, Ruvaama Higun, Hulhumale' 23000",
+    "phone": "+960 7787773",
+    "email": "info@faisacloud.com",
+    "website": "http://faisacloud.com",
+    "taxId": "114250GST501"
+  },
+  "tax": {
+    "defaultTaxRate": 8,
+    "taxName": "Sales Tax",
+    "taxIncluded": false
+  },
+  "businessHours": [
+    {
+      "day": "Monday",
+      "isOpen": true,
+      "openTime": "09:00",
+      "closeTime": "18:00"
+    },
+    {
+      "day": "Tuesday",
+      "isOpen": true,
+      "openTime": "09:00",
+      "closeTime": "18:00"
+    },
+    {
+      "day": "Wednesday",
+      "isOpen": true,
+      "openTime": "09:00",
+      "closeTime": "18:00"
+    },
+    {
+      "day": "Thursday",
+      "isOpen": true,
+      "openTime": "09:00",
+      "closeTime": "18:00"
+    },
+    {
+      "day": "Friday",
+      "isOpen": true,
+      "openTime": "09:00",
+      "closeTime": "20:00"
+    },
+    {
+      "day": "Saturday",
+      "isOpen": true,
+      "openTime": "10:00",
+      "closeTime": "18:00"
+    },
+    {
+      "day": "Sunday",
+      "isOpen": false,
+      "openTime": "10:00",
+      "closeTime": "16:00"
+    }
+  ],
+  "receipt": {
+    "showLogo": true,
+    "showAddress": true,
+    "showPhone": true,
+    "showEmail": false,
+    "footerMessage": "Thank you for your business!",
+    "printAutomatically": false
+  },
+  "system": {
+    "currency": "USD",
+    "dateFormat": "MM/DD/YYYY",
+    "timeFormat": "12h",
+    "lowStockThreshold": 10,
+    "autoBackup": true,
+    "backupFrequency": "daily"
+  }
+}
