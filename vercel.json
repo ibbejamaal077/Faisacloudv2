@@ -1,4 +1,4 @@
 {
-  "version": 2,
-  "framework": "nextjs"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["bom1"]
 }

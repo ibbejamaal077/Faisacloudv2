@@ -1,0 +1,10 @@
+# Never upload local secrets or build output from this PC
+.env
+.env.*
+!.env.example
+.dev.vars
+node_modules
+.next
+.open-next
+.wrangler
+lib/generated

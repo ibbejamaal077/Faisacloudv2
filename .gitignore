@@ -2,7 +2,6 @@
 
 # dependencies
 /node_modules
-/node_modules_old
 
 # next.js
 /.next/
@@ -26,3 +25,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/lib/generated/
+
+!.env.example
+
+# Cloudflare
+.open-next
+.wrangler
+.dev.vars
